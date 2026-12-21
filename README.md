@@ -1,4 +1,4 @@
-# Quest Game Tuner
+# <img width="50" height="50" alt="app_icon" align="absmiddle" src="https://github.com/user-attachments/assets/44e8e9fa-6476-4479-8c5c-c20a3cc27b54" /> Quest Game Tuner
 Unlock the full power of Meta Quest headsets by modifying system parameters. [Get Quest Game Tuner on itch.io!](https://threethan.itch.io/quest-game-tuner)
 
 > [!NOTE]
